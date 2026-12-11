@@ -36,7 +36,7 @@
   libxcb,
 }:
 let
-  version = "0.0.7";
+  version = "0.0.10";
 
   # The versioned directory is immutable; the flat copies in stable/desktop/
   # (and the www.nautili.dev/download/stable/* redirects) move with each release.
@@ -44,11 +44,11 @@ let
   sources = {
     x86_64-linux = {
       file = "nautili-desktop-linux-amd64.deb";
-      hash = "sha256-YXG6iIseUzM3VEkdgyE1QqNWZx5mZR6OV+VztWKUu2s=";
+      hash = "sha256-RvdqW6+IMxPKzjrNfa3xsciNwC4QuvYk1mVAigog5yY=";
     };
     aarch64-darwin = {
       file = "nautili-desktop-mac-arm64.zip";
-      hash = "sha256-flEdMN+oAn7O9rZNz2q/fGKjcZukQeVGg5QuKdz0KCQ=";
+      hash = "sha256-e4r5YBq6W9IeRT1Guxuz7yDWlTZRkGoGZ060/eQkf+c=";
     };
   };
 

@@ -8,7 +8,7 @@
   sysctl,
 }:
 let
-  version = "0.0.7";
+  version = "0.0.10";
 
   # `@nautili/tui` is only a Node shim that locates and execs a prebuilt
   # binary from one of the `@nautili/nt-<platform>-<arch>` packages, so we
@@ -18,11 +18,11 @@ let
   sources = {
     x86_64-linux = {
       npmName = "nt-linux-x64";
-      hash = "sha512-zuj5aoMD+cZsQS4yCO46ThflYej6jEuenl6IXjw7W3+14nYF+1slkMVEh+/nSINA6EoEIuFW2Ba/aZytULuyjQ==";
+      hash = "sha512-cCCXd20evpHPVfJwaPGmGPAAoO++5snJWYzb8Ev00xV7AmKzi3cQ1t9fH2mRVBn7p5u5gWbNwk+gq8+v+jmGnw==";
     };
     aarch64-darwin = {
       npmName = "nt-darwin-arm64";
-      hash = "sha512-SnsJpp/c8IPmGxkmI+9WiD8xr9VbFa8WscPP6/86e3WRrJ8EcmSxcLEtI7YELfFPHSMMgVMcBjLLXspDXgoXxg==";
+      hash = "sha512-Iv0PRSsMuemt8Pz5FQnnjKLtHbw8z+/adFIruVcSWVyKNintpJ1byFriIhF9eWFQdlt0lDzBBZ8WYBUfQMJr6Q==";
     };
   };
 
